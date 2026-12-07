@@ -1,65 +1,71 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111827,50:4F46E5,100:06B6D4&text=XY&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=AI%20Applications%20%C2%B7%20Agents%20%C2%B7%20Security&descAlignY=60&descSize=19" alt="XY 个人主页横幅" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0F172A,50:4F46E5,100:06B6D4&text=XY&fontColor=FFFFFF&fontSize=54&fontAlignY=34&desc=AI%20Agent%20%26%20Application%20Engineer&descAlignY=60&descSize=18" alt="XY — AI Agent 与应用工程师" />
 
 [English](README.md) · [**简体中文**](README.zh-CN.md) · [日本語](README.ja.md)
 
-### AI 应用开发者 · Agent 工作流探索者
+### AI Agent 与应用工程师
 
-我构建能够**行动、验证与恢复**的 AI 应用，<br />
-专注于 Agent、人工控制与可靠执行。
+**我构建实用的 AI 应用与可靠的 Agent 工作流。**<br />
+计算机科学本科生，关注可靠、可控的 AI 系统。
 
-[![GitHub](https://img.shields.io/badge/GitHub-XY--code1-181717?style=for-the-badge&logo=github)](https://github.com/XY-code1)
-[![Email](https://img.shields.io/badge/Email-联系我-4A90E2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xyuzzz123456@gmail.com)
-[![小红书](https://img.shields.io/badge/小红书-XY-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/6a63c2420000000013031400)
+[![GitHub](https://img.shields.io/badge/GitHub-XY--code1-181717?style=flat-square&logo=github)](https://github.com/XY-code1)
+[![X](https://img.shields.io/badge/X-@XY__code1-000000?style=flat-square&logo=x)](https://x.com/XY_code1)
+[![Email](https://img.shields.io/badge/Email-Contact-2563EB?style=flat-square&logo=gmail)](mailto:xyuzzz123456@gmail.com)
 
 </div>
 
-## 关注方向
+## 技术方向
 
-`AI Agents` · `LLM 应用` · `RAG` · `Human-in-the-loop` · `AI 安全`
+`Agent 工程` · `Harness 工程` · `MCP 与工具调用` · `Agent 编排`<br />
+`AI 应用后端` · `RAG 与知识检索` · `工作流可靠性` · `AI 安全`
 
 ## 技术栈
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,vite,java,c,rust,git,github&perline=10" alt="技术栈" />
-</p>
+| 类别 | 技术 |
+| --- | --- |
+| 编程语言 | Python · TypeScript · JavaScript · Java · C |
+| 前端 | React · Next.js · Vite · Tailwind CSS |
+| 后端 | FastAPI · Pydantic · SQLAlchemy |
+| 数据 | PostgreSQL · JSONB |
+| AI 工程 | Agent 工作流 · MCP · 工具调用 · RAG · Provider Adapter |
+| 工程化 | Git · GitHub Actions · Docker · pytest · Vitest |
 
 ## 精选项目
 
-<a href="https://github.com/XY-code1/plan-guardian">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=XY-code1&repo=plan-guardian&v=2&theme=transparent&hide_border=true" alt="Schedule Guardian" />
-</a>
-<a href="https://github.com/XY-code1/accessible-beauty-ai">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=XY-code1&repo=accessible-beauty-ai&theme=transparent&hide_border=true" alt="Accessible Beauty AI" />
-</a>
-
-- **[Schedule Guardian](https://github.com/XY-code1/plan-guardian)** — 面向日程冲突、支持人工确认与结果验证的 Agent。
-- **[Accessible Beauty AI](https://github.com/XY-code1/accessible-beauty-ai)** — 提供实时无障碍指导的 AI 美妆练习助手。
-- **[LvLing Travel Agent](https://github.com/XY-code1/LvLing-Travel-Agent)** — AI 旅行助手与数字人平台。
+| 项目 | 项目简介 | 经核验的当前状态 |
+| --- | --- | --- |
+| **[Exporbit](https://github.com/XY-code1/exporbit)** | AI 外贸商务智能平台，覆盖询盘理解、客户与产品智能、知识研究、证据管理和商务行动建议。 | 全栈原型已实现从询盘到行动的核心流程；文档中的部分生产架构仍处于规划阶段。 |
+| **[Nexora](https://github.com/XY-code1/Nexora)** | Local-first 个人知识工作空间，提供用户确认记忆、权限感知 MCP 访问与生命周期审计。 | Core、本地 API、审核 UI、MCP Gateway、安全控制与 Windows 工作流均已实现。 |
+| **[AI Live Copilot](https://github.com/XY-code1/AI-Live-Copilot)** | 面向直播的内容智能平台，支持产品研究、竞品分析、结构化脚本生成与事实核验。 | 浏览器工作台及 P1–P6 应用流程已实现；实时语音 Copilot 与桌面封装属于后续工作。 |
+| **[Nexora Anna Edition](https://github.com/XY-code1/Nexora-Anna-Edition)** | 面向 Anna AI OS 的轻量记忆应用，包含候选记忆审核、权限级别、最小披露和 APS 持久化。 | 处于功能性重建与本地验证阶段，尚未发布到 Anna App Store。 |
+| **[Schedule Guardian](https://github.com/XY-code1/plan-guardian)** | 遵循**观察 → 规划 → 审批 → 执行 → 验证**的日程 Agent。 | 已实现基于模拟日历数据的确定性本地流程；真实 Provider 与持续监控仍在规划中。 |
+| **[LvLing Travel Agent](https://github.com/XY-code1/LvLing-Travel-Agent)** | 多城市 AI 旅行 Agent 与数字人平台，包含工具调用、本地 RAG、Provider Adapter 和可追溯回答。 | Web、后端、Agent、检索与 Provider 接入主链路已实现；外部能力需配置相应 Provider。 |
 
 ## 开源贡献
 
-### 近期已合并
+以下为按项目分组、已核验合并状态的 Pull Request：
 
-- **[Tencent/teamai-cli](https://github.com/Tencent/teamai-cli)** — 通过安全退役仓库替换前的侧工作树（[#1327](https://github.com/Tencent/teamai-cli/pull/1327)）、简化归档写入锁（[#1375](https://github.com/Tencent/teamai-cli/pull/1375)）以及串行化工作流归档发布（[#1382](https://github.com/Tencent/teamai-cli/pull/1382)），提升会话归档可靠性。
-- **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)** — 在回退到 GBK 前拒绝无效 UTF-8，修复 CSV/TSV 预览的编码识别（[#4479](https://github.com/Tencent/WeKnora/pull/4479)）。
-- **[morluto/rea](https://github.com/morluto/rea)** — 在生成的 Evidence 中保留浏览器 Bundle 的有效来源域范围（[#4413](https://github.com/morluto/rea/pull/4413)），并拆分真实 CLI 子进程的超时周期，改善 Windows 测试稳定性与故障诊断（[#5019](https://github.com/morluto/rea/pull/5019)）。
-- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** — 修复 SQLite 持久化运行事件时间戳时的时区偏移保留问题（[#6894](https://github.com/bytedance/deer-flow/pull/6894)）。
+- **[Tencent/teamai-cli](https://github.com/Tencent/teamai-cli)** — 强化命名空间选择、平台菜单、迁移与推送限制等 CLI 输入边界（[#2169](https://github.com/Tencent/teamai-cli/pull/2169)、[#2188](https://github.com/Tencent/teamai-cli/pull/2188)、[#2168](https://github.com/Tencent/teamai-cli/pull/2168)、[#2149](https://github.com/Tencent/teamai-cli/pull/2149)）；澄清团队引用约束（[#2135](https://github.com/Tencent/teamai-cli/pull/2135)、[#2121](https://github.com/Tencent/teamai-cli/pull/2121)）；新增 ZCode 模型 I/O rollout 的只读导入（[#1877](https://github.com/Tencent/teamai-cli/pull/1877)）。
+- **[REA](https://github.com/morluto/rea)** — 改进 Windows CLI 测试诊断（[#5019](https://github.com/morluto/rea/pull/5019)），并在生成的 Evidence 中保留浏览器 Bundle 的来源域范围（[#4413](https://github.com/morluto/rea/pull/4413)）。
+- **[Future AGI](https://github.com/future-agi/future-agi)** — 在 tracer 通过率中排除未完成解析的评估（[#4409](https://github.com/future-agi/future-agi/pull/4409)）。
+- **[Exporbit](https://github.com/XY-code1/exporbit/pulls?q=is%3Apr+is%3Amerged)** — 通过已合并的项目 PR 交付询盘工作台、客户/产品智能、证据化研究、商务行动、部署与可靠性改进。
+- **[Nexora](https://github.com/XY-code1/Nexora)** — 新增面向 MCP 记忆搜索的本地 BM25、CJK 与双语检索（[#78](https://github.com/XY-code1/Nexora/pull/78)），以及可轮换、增量验证的审计日志（[#79](https://github.com/XY-code1/Nexora/pull/79)）。
 
-### 审查中
+## 研究兴趣
 
-- **[zalando-incubator/agentic-identity-broker](https://github.com/zalando-incubator/agentic-identity-broker)** — 为令牌交换增加独立且向后兼容的客户端断言 audience 配置（[#283](https://github.com/zalando-incubator/agentic-identity-broker/pull/283)）。
-- **[OpenSSF Scorecard](https://github.com/ossf/scorecard)** — 使用返回结果中的最新提交日期分析 GitLab 合并请求，同时保持原有结果顺序（[#5339](https://github.com/ossf/scorecard/pull/5339)）。
+- Agent Harness 与工作流可靠性
+- AI Agent 评测与基准测试
+- 时间与来源感知的 RAG
+- AI 应用安全
 
 ## GitHub 活跃度
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XY-code1&theme=github" alt="XY-code1 GitHub 活跃度" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XY-code1&theme=github_dark" alt="XY-code1 GitHub 活跃度" />
 </p>
 
-<div align="center">
+## 联系方式
 
-**构建真正有用的 AI，保留人的控制，并验证最终结果。**
-
-</div>
+欢迎交流 AI Agent 工程、可靠工作流与开源协作。<br />
+[GitHub](https://github.com/XY-code1) · [X](https://x.com/XY_code1) · [邮箱](mailto:xyuzzz123456@gmail.com)

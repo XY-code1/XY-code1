@@ -1,65 +1,71 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:111827,50:4F46E5,100:06B6D4&text=XY&fontColor=FFFFFF&fontSize=58&fontAlignY=38&desc=AI%20Applications%20%C2%B7%20Agents%20%C2%B7%20Security&descAlignY=60&descSize=19" alt="XY プロフィールバナー" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0F172A,50:4F46E5,100:06B6D4&text=XY&fontColor=FFFFFF&fontSize=54&fontAlignY=34&desc=AI%20Agent%20%26%20Application%20Engineer&descAlignY=60&descSize=18" alt="XY — AI Agent & Application Engineer" />
 
 [English](README.md) · [简体中文](README.zh-CN.md) · [**日本語**](README.ja.md)
 
-### AIアプリケーション開発者 · Agentワークフロー探究者
+### AI Agent & Application Engineer
 
-**行動・検証・復旧**できるAIアプリケーションを開発し、<br />
-Agent、人間による制御、信頼できる実行に注力しています。
+**実用的なAIアプリケーションと、信頼できるAgentワークフローを構築しています。**<br />
+コンピュータサイエンスを学ぶ学部生として、信頼性と人間による制御を重視したAIシステムに取り組んでいます。
 
-[![GitHub](https://img.shields.io/badge/GitHub-XY--code1-181717?style=for-the-badge&logo=github)](https://github.com/XY-code1)
-[![Email](https://img.shields.io/badge/Email-Contact-4A90E2?style=for-the-badge&logo=gmail&logoColor=white)](mailto:xyuzzz123456@gmail.com)
-[![Xiaohongshu](https://img.shields.io/badge/Xiaohongshu-XY-FF2442?style=for-the-badge&logo=xiaohongshu&logoColor=white)](https://www.xiaohongshu.com/user/profile/6a63c2420000000013031400)
+[![GitHub](https://img.shields.io/badge/GitHub-XY--code1-181717?style=flat-square&logo=github)](https://github.com/XY-code1)
+[![X](https://img.shields.io/badge/X-@XY__code1-000000?style=flat-square&logo=x)](https://x.com/XY_code1)
+[![Email](https://img.shields.io/badge/Email-Contact-2563EB?style=flat-square&logo=gmail)](mailto:xyuzzz123456@gmail.com)
 
 </div>
 
-## 注力分野
+## 技術フォーカス
 
-`AI Agents` · `LLM Applications` · `RAG` · `Human-in-the-loop` · `AI Security`
+`Agent Engineering` · `Harness Engineering` · `MCP & Tool Calling` · `Agent Orchestration`<br />
+`AI Application Backend` · `RAG & Knowledge Retrieval` · `Workflow Reliability` · `AI Security`
 
 ## 技術スタック
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,ts,js,react,vite,java,c,rust,git,github&perline=10" alt="技術スタック" />
-</p>
+| カテゴリ | 技術 |
+| --- | --- |
+| 言語 | Python · TypeScript · JavaScript · Java · C |
+| フロントエンド | React · Next.js · Vite · Tailwind CSS |
+| バックエンド | FastAPI · Pydantic · SQLAlchemy |
+| データ | PostgreSQL · JSONB |
+| AIエンジニアリング | Agent Workflows · MCP · Tool Calling · RAG · Provider Adapters |
+| エンジニアリング | Git · GitHub Actions · Docker · pytest · Vitest |
 
 ## 注目プロジェクト
 
-<a href="https://github.com/XY-code1/plan-guardian">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=XY-code1&repo=plan-guardian&v=2&theme=transparent&hide_border=true" alt="Schedule Guardian" />
-</a>
-<a href="https://github.com/XY-code1/accessible-beauty-ai">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/pin/?username=XY-code1&repo=accessible-beauty-ai&theme=transparent&hide_border=true" alt="Accessible Beauty AI" />
-</a>
+| プロジェクト | 概要 | 確認済みの現状 |
+| --- | --- | --- |
+| **[Exporbit](https://github.com/XY-code1/exporbit)** | 問い合わせ理解、顧客・製品インテリジェンス、ナレッジ調査、Evidence管理、ビジネスアクション提案を扱うAI輸出BI。 | 問い合わせからアクションまでの中核フローをフルスタックのプロトタイプで実装済み。文書化された本番アーキテクチャの一部は計画段階です。 |
+| **[Nexora](https://github.com/XY-code1/Nexora)** | ユーザー確認型メモリ、権限対応MCPアクセス、ライフサイクル監査を備えたlocal-first個人ナレッジワークスペース。 | Core、ローカルAPI、レビューUI、MCP Gateway、セキュリティ制御、Windowsワークフローを実装済みです。 |
+| **[AI Live Copilot](https://github.com/XY-code1/AI-Live-Copilot)** | 商品調査、競合分析、構造化スクリプト生成、事実検証を支援するライブ配信コンテンツインテリジェンス。 | ブラウザワークベンチとP1–P6のアプリフローを実装済み。リアルタイム音声Copilotとデスクトップ化は今後の作業です。 |
+| **[Nexora Anna Edition](https://github.com/XY-code1/Nexora-Anna-Edition)** | 候補メモリのレビュー、権限レベル、最小開示、APS永続化を備えたAnna AI OS向け軽量メモリアプリ。 | 機能再構築とローカル検証の段階で、Anna App Storeには未公開です。 |
+| **[Schedule Guardian](https://github.com/XY-code1/plan-guardian)** | **Observe → Plan → Approve → Execute → Verify**を中心とするスケジューリングAgent。 | 模擬カレンダーデータによる決定論的ローカルフローを実装済み。実Providerと継続監視は計画段階です。 |
+| **[LvLing Travel Agent](https://github.com/XY-code1/LvLing-Travel-Agent)** | Tool Calling、ローカルRAG、Provider Adapter、追跡可能な回答を備えた多都市AI旅行Agent／デジタルヒューマンプラットフォーム。 | Web、バックエンド、Agent、検索、Provider連携の主要経路を実装済み。外部機能には各Providerの設定が必要です。 |
 
-- **[Schedule Guardian](https://github.com/XY-code1/plan-guardian)** — スケジュール競合を扱い、人間の承認と結果検証を備えたAgent。
-- **[Accessible Beauty AI](https://github.com/XY-code1/accessible-beauty-ai)** — メイク練習をリアルタイムで支援するアクセシブルなAIアシスタント。
-- **[LvLing Travel Agent](https://github.com/XY-code1/LvLing-Travel-Agent)** — AI旅行エージェントとデジタルヒューマンのプラットフォーム。
+## オープンソースへの貢献
 
-## オープンソース
+マージ済みであることを確認したPull Requestをプロジェクト別に掲載しています。
 
-### 最近マージされたコントリビューション
+- **[Tencent/teamai-cli](https://github.com/Tencent/teamai-cli)** — namespace選択、platform menu、migration／push limitのCLI入力境界を強化（[#2169](https://github.com/Tencent/teamai-cli/pull/2169)、[#2188](https://github.com/Tencent/teamai-cli/pull/2188)、[#2168](https://github.com/Tencent/teamai-cli/pull/2168)、[#2149](https://github.com/Tencent/teamai-cli/pull/2149)）。team refの制約を明確化（[#2135](https://github.com/Tencent/teamai-cli/pull/2135)、[#2121](https://github.com/Tencent/teamai-cli/pull/2121)）。ZCode model I/O rolloutの読み取り専用取り込みを追加（[#1877](https://github.com/Tencent/teamai-cli/pull/1877)）。
+- **[REA](https://github.com/morluto/rea)** — Windows CLIテストの診断性を改善（[#5019](https://github.com/morluto/rea/pull/5019)）し、生成Evidenceにbrowser bundleのorigin scopeを保持（[#4413](https://github.com/morluto/rea/pull/4413)）。
+- **[Future AGI](https://github.com/future-agi/future-agi)** — tracerのpass rateから未解決のevaluationを除外（[#4409](https://github.com/future-agi/future-agi/pull/4409)）。
+- **[Exporbit](https://github.com/XY-code1/exporbit/pulls?q=is%3Apr+is%3Amerged)** — マージ済みPRを通じ、問い合わせワークスペース、顧客・製品インテリジェンス、Evidenceベース調査、ビジネスアクション、デプロイ、信頼性改善を実装。
+- **[Nexora](https://github.com/XY-code1/Nexora)** — MCPメモリ検索向けローカルBM25・CJK・バイリンガル検索（[#78](https://github.com/XY-code1/Nexora/pull/78)）と、ローテーション／増分検証対応の監査ログ（[#79](https://github.com/XY-code1/Nexora/pull/79)）を追加。
 
-- **[Tencent/teamai-cli](https://github.com/Tencent/teamai-cli)** — リポジトリ置換前のサイドワークツリーの安全な退役（[#1327](https://github.com/Tencent/teamai-cli/pull/1327)）、アーカイブ書き込みロックの簡素化（[#1375](https://github.com/Tencent/teamai-cli/pull/1375)）、ワークフローのアーカイブ公開の直列化（[#1382](https://github.com/Tencent/teamai-cli/pull/1382)）により、セッションアーカイブの信頼性を向上。
-- **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)** — GBKへフォールバックする前に不正なUTF-8を拒否し、CSV/TSVプレビューの文字コード判定を修正（[#4479](https://github.com/Tencent/WeKnora/pull/4479)）。
-- **[morluto/rea](https://github.com/morluto/rea)** — 生成されたEvidenceにブラウザBundleの有効なオリジンスコープを保持（[#4413](https://github.com/morluto/rea/pull/4413)）し、実CLIサブプロセスのタイムアウトを分離してWindowsテストの安定性と診断性を改善（[#5019](https://github.com/morluto/rea/pull/5019)）。
-- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** — SQLiteへ実行イベントのタイムスタンプを保存する際、タイムゾーンオフセットを正しく保持（[#6894](https://github.com/bytedance/deer-flow/pull/6894)）。
+## 研究関心
 
-### レビュー中
-
-- **[zalando-incubator/agentic-identity-broker](https://github.com/zalando-incubator/agentic-identity-broker)** — トークン交換向けに、後方互換性のあるクライアントアサーション専用audience設定を追加（[#283](https://github.com/zalando-incubator/agentic-identity-broker/pull/283)）。
-- **[OpenSSF Scorecard](https://github.com/ossf/scorecard)** — 結果順序を変更せず、返された最新コミット日時をGitLabマージリクエスト分析に使用（[#5339](https://github.com/ossf/scorecard/pull/5339)）。
+- Agent Harnessとワークフロー信頼性
+- AI Agentの評価とベンチマーク
+- 時間・来歴を考慮したRAG
+- AIアプリケーションセキュリティ
 
 ## GitHubアクティビティ
 
 <p align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XY-code1&theme=github" alt="XY-code1 GitHubアクティビティ" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XY-code1&theme=github_dark" alt="XY-code1 GitHubアクティビティ" />
 </p>
 
-<div align="center">
+## 連絡先
 
-**役に立つAIをつくる。人間の制御を守る。結果を検証する。**
-
-</div>
+AI Agentエンジニアリング、信頼できるワークフロー、オープンソース協働について、ぜひお話しください。<br />
+[GitHub](https://github.com/XY-code1) · [X](https://x.com/XY_code1) · [Email](mailto:xyuzzz123456@gmail.com)

@@ -1,94 +1,71 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0F172A,50:6366F1,100:22D3EE&text=XY&fontColor=FFFFFF&fontSize=56&fontAlignY=35&desc=Local-first%20AI%20%C2%B7%20Agents%20%C2%B7%20Privacy&descAlignY=62&descSize=18" alt="XY banner" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=190&color=0:0F172A,50:4F46E5,100:06B6D4&text=XY&fontColor=FFFFFF&fontSize=54&fontAlignY=34&desc=AI%20Agent%20%26%20Application%20Engineer&descAlignY=60&descSize=18" alt="XY — AI Agent & Application Engineer" />
 
-### Local-first AI applications & agents
+[**English**](README.md) · [简体中文](README.zh-CN.md) · [日本語](README.ja.md)
 
-**I build tools that keep personal data local and make agent actions reviewable.**
+### AI Agent & Application Engineer
 
-[![English](https://img.shields.io/badge/English-README-4F46E5?style=for-the-badge)](README.md)
-[![中文](https://img.shields.io/badge/简体中文-README-4F46E5?style=for-the-badge)](README.zh-CN.md)
-[![日本語](https://img.shields.io/badge/日本語-README-4F46E5?style=for-the-badge)](README.ja.md)
+**I build practical AI applications and reliable agent workflows.**<br />
+Undergraduate Computer Science student exploring dependable, human-controlled AI systems.
 
-<br/>
-
-[![GitHub](https://img.shields.io/badge/GitHub-XY--code1-181717?style=for-the-badge&logo=github)](https://github.com/XY-code1)
-[![X](https://img.shields.io/badge/X-@XY__code1-000000?style=for-the-badge&logo=x)](https://x.com/XY_code1)
-[![Email](https://img.shields.io/badge/Email-Contact-4A90E2?style=for-the-badge&logo=gmail)](mailto:xyuzzz123456@gmail.com)
+[![GitHub](https://img.shields.io/badge/GitHub-XY--code1-181717?style=flat-square&logo=github)](https://github.com/XY-code1)
+[![X](https://img.shields.io/badge/X-@XY__code1-000000?style=flat-square&logo=x)](https://x.com/XY_code1)
+[![Email](https://img.shields.io/badge/Email-Contact-2563EB?style=flat-square&logo=gmail)](mailto:xyuzzz123456@gmail.com)
 
 </div>
 
----
+## Technical Focus
+
+`Agent Engineering` · `Harness Engineering` · `MCP & Tool Calling` · `Agent Orchestration`<br />
+`AI Application Backends` · `RAG & Knowledge Retrieval` · `Workflow Reliability` · `AI Security`
+
+## Technical Skills
+
+| Category | Technologies |
+| --- | --- |
+| Languages | Python · TypeScript · JavaScript · Java · C |
+| Frontend | React · Next.js · Vite · Tailwind CSS |
+| Backend | FastAPI · Pydantic · SQLAlchemy |
+| Data | PostgreSQL · JSONB |
+| AI Engineering | Agent Workflows · MCP · Tool Calling · RAG · Provider Adapters |
+| Engineering | Git · GitHub Actions · Docker · pytest · Vitest |
 
 ## Featured Projects
 
-<table>
-<tr>
-<td width="50%" align="center">
+| Project | What it does | Verified status |
+| --- | --- | --- |
+| **[Exporbit](https://github.com/XY-code1/exporbit)** | AI export business intelligence: inquiry understanding, customer and product intelligence, knowledge research, evidence, and recommended business actions. | Full-stack prototype implements the core inquiry-to-action workflow; some documented production architecture remains planned. |
+| **[Nexora](https://github.com/XY-code1/Nexora)** | Local-first personal knowledge workspace with user-confirmed memory, permission-aware MCP access, and lifecycle auditing. | Core, local API, review UI, MCP gateway, security controls, and Windows workflow are implemented. |
+| **[AI Live Copilot](https://github.com/XY-code1/AI-Live-Copilot)** | Livestream content intelligence for product research, competitive analysis, structured script generation, and factual verification. | Browser workbench and P1–P6 application workflow are implemented; realtime speech copilot and desktop packaging are future work. |
+| **[Nexora Anna Edition](https://github.com/XY-code1/Nexora-Anna-Edition)** | Lightweight memory app for Anna AI OS with reviewed candidates, permission levels, minimal disclosure, and APS persistence. | Functional rebuild and local validation stage; not published to the Anna App Store. |
+| **[Schedule Guardian](https://github.com/XY-code1/plan-guardian)** | Scheduling agent built around **Observe → Plan → Approve → Execute → Verify**. | Deterministic local workflow is implemented with simulated calendar data; live providers and continuous monitoring are planned. |
+| **[LvLing Travel Agent](https://github.com/XY-code1/LvLing-Travel-Agent)** | Multi-city AI travel agent and digital-human platform with tool calling, local RAG, provider adapters, and traceable answers. | Core web, backend, agent, retrieval, and provider integration paths are implemented; external capabilities require configured providers. |
 
-**[NEXORA / 知序](https://github.com/XY-code1/Nexora)**  
-Local-first personal knowledge workspace  
-Notes stay in a private Markdown vault · Confirm what becomes memory · Control agent access via MCP
+## Open Source Contributions
 
-[![Stars](https://img.shields.io/github/stars/XY-code1/Nexora?style=flat-square&color=6366F1)](https://github.com/XY-code1/Nexora)
-[![License](https://img.shields.io/github/license/XY-code1/Nexora?style=flat-square)](https://github.com/XY-code1/Nexora)
+Verified merged pull requests, grouped by project:
 
-</td>
-<td width="50%" align="center">
+- **[Tencent/teamai-cli](https://github.com/Tencent/teamai-cli)** — strengthened CLI input boundaries for namespace selection, platform menus, migration and push limits ([#2169](https://github.com/Tencent/teamai-cli/pull/2169), [#2188](https://github.com/Tencent/teamai-cli/pull/2188), [#2168](https://github.com/Tencent/teamai-cli/pull/2168), [#2149](https://github.com/Tencent/teamai-cli/pull/2149)); clarified team-reference constraints ([#2135](https://github.com/Tencent/teamai-cli/pull/2135), [#2121](https://github.com/Tencent/teamai-cli/pull/2121)); added read-only ZCode model I/O rollout ingestion ([#1877](https://github.com/Tencent/teamai-cli/pull/1877)).
+- **[REA](https://github.com/morluto/rea)** — improved Windows CLI test diagnostics ([#5019](https://github.com/morluto/rea/pull/5019)) and preserved browser-bundle origin scope in generated evidence ([#4413](https://github.com/morluto/rea/pull/4413)).
+- **[Future AGI](https://github.com/future-agi/future-agi)** — excluded unresolved evaluations from tracer pass-rate calculations ([#4409](https://github.com/future-agi/future-agi/pull/4409)).
+- **[Exporbit](https://github.com/XY-code1/exporbit/pulls?q=is%3Apr+is%3Amerged)** — shipped the inquiry workspace, product/customer intelligence, evidence-backed research, business actions, deployment, and reliability improvements across merged project PRs.
+- **[Nexora](https://github.com/XY-code1/Nexora)** — added local BM25/CJK bilingual MCP memory search ([#78](https://github.com/XY-code1/Nexora/pull/78)) and incremental, rotating audit-log verification ([#79](https://github.com/XY-code1/Nexora/pull/79)).
 
-**[LvLing Travel Agent](https://github.com/XY-code1/LvLing-Travel-Agent)**  
-AI Travel Agent & Digital Human Platform  
-Travel Agent + Harness + Tool Calling + RAG + Digital Human
+## Research Interests
 
-[![Stars](https://img.shields.io/github/stars/XY-code1/LvLing-Travel-Agent?style=flat-square&color=6366F1)](https://github.com/XY-code1/LvLing-Travel-Agent)
+- Agent Harness and Workflow Reliability
+- AI Agent Evaluation and Benchmarking
+- Temporal and Provenance-aware RAG
+- AI Application Security
 
-</td>
-</tr>
-<tr>
-<td width="50%" align="center">
+## GitHub Activity
 
-**[Schedule Guardian](https://github.com/XY-code1/plan-guardian)**  
-Scheduling agent with human approval  
-Checks conflicts · Asks for confirmation · Verifies schedule changes
+<p align="center">
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=XY-code1&theme=github_dark" alt="XY-code1 GitHub activity" />
+</p>
 
-</td>
-<td width="50%" align="center">
+## Contact
 
-**[Accessible Beauty AI](https://github.com/XY-code1/accessible-beauty-ai)**  
-Real-time accessible AI guidance for makeup practice
-
-</td>
-</tr>
-</table>
-
----
-
-## Selected Open Source Contributions
-
-Merged PRs focused on **agent interoperability, identity, and reliability**:
-
-- **[Tencent/teamai-cli](https://github.com/Tencent/teamai-cli)** — Read-only session adapters for Pi / Oh My Pi, Muse Code, Hermes, GitHub Copilot CLI; improved archive reliability
-- **[bytedance/deer-flow](https://github.com/bytedance/deer-flow)** — Correct timezone offset handling when persisting run-event timestamps
-- **[Tencent/WeKnora](https://github.com/Tencent/WeKnora)** — Fixed CSV/TSV encoding detection
-- **[zalando-incubator/agentic-identity-broker](https://github.com/zalando-incubator/agentic-identity-broker)** — Backward-compatible client-assertion audience for token exchange
-- **[morluto/rea](https://github.com/morluto/rea)** — Browser-bundle origin scope & Windows CLI diagnostics improvements
-
-[→ View all contributions](https://github.com/pulls?q=is%3Apr+author%3AXY-code1+-user%3AXY-code1)
-
----
-
-## What I look for in an agent workflow
-
-| Principle | Question |
-|-----------|----------|
-| **Control** | Can the user see and approve changes before they happen? |
-| **Verification** | Can the system check what actually happened, not just what it intended to do? |
-| **Data boundaries** | Can the user decide what gets remembered and what an agent can access? |
-
----
-
-<div align="center">
-
-**Making ideas real, one project at a time.**
-
-</div>
+Open to discussing AI agent engineering, reliable workflows, and open-source collaboration.<br />
+[GitHub](https://github.com/XY-code1) · [X](https://x.com/XY_code1) · [Email](mailto:xyuzzz123456@gmail.com)
