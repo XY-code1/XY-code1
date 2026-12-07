@@ -32,15 +32,15 @@
 ## 注目プロジェクト
 
 <p align="center">
-  <a href="https://github.com/XY-code1/exporbit"><img width="49%" src="./assets/exporbit-card.svg" alt="Exporbit" /></a>
-  <a href="https://github.com/XY-code1/Nexora"><img width="49%" src="./assets/nexora-card.svg" alt="Nexora" /></a>
-  <a href="https://github.com/XY-code1/AI-Live-Copilot"><img width="49%" src="./assets/ai-live-copilot-card.svg" alt="AI Live Copilot" /></a>
-  <a href="https://github.com/XY-code1/Nexora-Anna-Edition"><img width="49%" src="./assets/nexora-anna-card.svg" alt="Nexora Anna Edition" /></a>
-  <a href="https://github.com/XY-code1/plan-guardian"><img width="49%" src="./assets/schedule-guardian-card.svg" alt="Schedule Guardian" /></a>
-  <a href="https://github.com/XY-code1/LvLing-Travel-Agent"><img width="49%" src="./assets/lvling-card.svg" alt="LvLing Travel Agent" /></a>
+  <a href="https://github.com/XY-code1/exporbit"><img width="32%" src="./assets/exporbit-card.svg" alt="Exporbit" /></a>
+  <a href="https://github.com/XY-code1/Nexora"><img width="32%" src="./assets/nexora-card.svg" alt="Nexora" /></a>
+  <a href="https://github.com/XY-code1/AI-Live-Copilot"><img width="32%" src="./assets/ai-live-copilot-card.svg" alt="AI Live Copilot" /></a>
+  <a href="https://github.com/XY-code1/Nexora-Anna-Edition"><img width="32%" src="./assets/nexora-anna-card.svg" alt="Nexora Anna Edition" /></a>
+  <a href="https://github.com/XY-code1/plan-guardian"><img width="32%" src="./assets/schedule-guardian-card.svg" alt="Schedule Guardian" /></a>
+  <a href="https://github.com/XY-code1/LvLing-Travel-Agent"><img width="32%" src="./assets/lvling-card.svg" alt="LvLing Travel Agent" /></a>
 </p>
 
-<sub>実装境界は各リポジトリに明記しています。主な内容：Exporbitの問い合わせからアクションまでのプロトタイプ、NexoraのローカルAPI・レビューUI・権限制御MCP、AI Live CopilotのP1–P6ブラウザワークフロー、Anna Editionのローカル検証版、Schedule Guardianの模擬カレンダーフロー、LvLingのProvider連携旅行Agentスタック。</sub>
+
 
 ## オープンソース
 

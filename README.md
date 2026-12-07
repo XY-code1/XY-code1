@@ -32,15 +32,15 @@ Computer Science undergraduate · Agent systems · Human control · Verifiable e
 ## Featured Work
 
 <p align="center">
-  <a href="https://github.com/XY-code1/exporbit"><img width="49%" src="./assets/exporbit-card.svg" alt="Exporbit" /></a>
-  <a href="https://github.com/XY-code1/Nexora"><img width="49%" src="./assets/nexora-card.svg" alt="Nexora" /></a>
-  <a href="https://github.com/XY-code1/AI-Live-Copilot"><img width="49%" src="./assets/ai-live-copilot-card.svg" alt="AI Live Copilot" /></a>
-  <a href="https://github.com/XY-code1/Nexora-Anna-Edition"><img width="49%" src="./assets/nexora-anna-card.svg" alt="Nexora Anna Edition" /></a>
-  <a href="https://github.com/XY-code1/plan-guardian"><img width="49%" src="./assets/schedule-guardian-card.svg" alt="Schedule Guardian" /></a>
-  <a href="https://github.com/XY-code1/LvLing-Travel-Agent"><img width="49%" src="./assets/lvling-card.svg" alt="LvLing Travel Agent" /></a>
+  <a href="https://github.com/XY-code1/exporbit"><img width="32%" src="./assets/exporbit-card.svg" alt="Exporbit" /></a>
+  <a href="https://github.com/XY-code1/Nexora"><img width="32%" src="./assets/nexora-card.svg" alt="Nexora" /></a>
+  <a href="https://github.com/XY-code1/AI-Live-Copilot"><img width="32%" src="./assets/ai-live-copilot-card.svg" alt="AI Live Copilot" /></a>
+  <a href="https://github.com/XY-code1/Nexora-Anna-Edition"><img width="32%" src="./assets/nexora-anna-card.svg" alt="Nexora Anna Edition" /></a>
+  <a href="https://github.com/XY-code1/plan-guardian"><img width="32%" src="./assets/schedule-guardian-card.svg" alt="Schedule Guardian" /></a>
+  <a href="https://github.com/XY-code1/LvLing-Travel-Agent"><img width="32%" src="./assets/lvling-card.svg" alt="LvLing Travel Agent" /></a>
 </p>
 
-<sub>Implemented boundaries are stated in each repository. Highlights: Exporbit's inquiry-to-action prototype; Nexora's local API, review UI and permission-aware MCP; AI Live Copilot's P1–P6 browser workflow; Anna Edition's local-validation build; Schedule Guardian's simulated calendar workflow; and LvLing's provider-backed travel-agent stack.</sub>
+
 
 ## Open Source
 

@@ -32,15 +32,15 @@
 ## 精选项目
 
 <p align="center">
-  <a href="https://github.com/XY-code1/exporbit"><img width="49%" src="./assets/exporbit-card.svg" alt="Exporbit" /></a>
-  <a href="https://github.com/XY-code1/Nexora"><img width="49%" src="./assets/nexora-card.svg" alt="Nexora" /></a>
-  <a href="https://github.com/XY-code1/AI-Live-Copilot"><img width="49%" src="./assets/ai-live-copilot-card.svg" alt="AI Live Copilot" /></a>
-  <a href="https://github.com/XY-code1/Nexora-Anna-Edition"><img width="49%" src="./assets/nexora-anna-card.svg" alt="Nexora Anna Edition" /></a>
-  <a href="https://github.com/XY-code1/plan-guardian"><img width="49%" src="./assets/schedule-guardian-card.svg" alt="Schedule Guardian" /></a>
-  <a href="https://github.com/XY-code1/LvLing-Travel-Agent"><img width="49%" src="./assets/lvling-card.svg" alt="LvLing Travel Agent" /></a>
+  <a href="https://github.com/XY-code1/exporbit"><img width="32%" src="./assets/exporbit-card.svg" alt="Exporbit" /></a>
+  <a href="https://github.com/XY-code1/Nexora"><img width="32%" src="./assets/nexora-card.svg" alt="Nexora" /></a>
+  <a href="https://github.com/XY-code1/AI-Live-Copilot"><img width="32%" src="./assets/ai-live-copilot-card.svg" alt="AI Live Copilot" /></a>
+  <a href="https://github.com/XY-code1/Nexora-Anna-Edition"><img width="32%" src="./assets/nexora-anna-card.svg" alt="Nexora Anna Edition" /></a>
+  <a href="https://github.com/XY-code1/plan-guardian"><img width="32%" src="./assets/schedule-guardian-card.svg" alt="Schedule Guardian" /></a>
+  <a href="https://github.com/XY-code1/LvLing-Travel-Agent"><img width="32%" src="./assets/lvling-card.svg" alt="LvLing Travel Agent" /></a>
 </p>
 
-<sub>实现边界以各仓库说明为准。重点包括：Exporbit 询盘到行动原型；Nexora 本地 API、审核 UI 与权限感知 MCP；AI Live Copilot P1–P6 浏览器工作流；Anna Edition 本地验证版本；Schedule Guardian 模拟日历流程；LvLing Provider 驱动的旅行 Agent 技术栈。</sub>
+
 
 ## 开源贡献
 
